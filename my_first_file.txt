@@ -1,4 +1,1 @@
-My first Git file
-Another line
-Adding parks info
 I'm adding text to my first file
